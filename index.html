@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUSH</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="default.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="tablet.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Noto+Sans+KR:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Noto+Sans+KR:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans+KR:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  
+</head>
+<body>
+    <header>
+        <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <a href="#" class="logo">LUSH</a>
+        <nav class="menu">
+            <a href="#best">베스트</a>
+            <a href="#categories">카테고리</a>
+            <a href="#brand">러쉬소개</a>
+            <a href="#stores">매장안내</a>
+            <a href="#gift">기프트</a>
+            <a href="#new">신제품</a>
+        </nav>
+        <div class="header-icon">
+            <a href="#" class="search"></a>
+            <a href="#" class="acount"></a>
+            <a href="#" class="cart"></a>
+        </div>
+    </header>
+
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <aside class="drawer" id="drawer">
+        <div class="drawer-header">
+            <button class="drawer-close" id="drawerClose">&times;</button>
+            <a href="#" class="drawer-cart cart"></a>
+        </div>
+        <nav class="drawer-nav">
+            <div class="drawer-group">
+                <p class="drawer-title">SHOP</p>
+                <a href="#best" class="drawer-link">베스트</a>
+                <a href="#categories" class="drawer-link">카테고리</a>
+                <a href="#gift" class="drawer-link">기프트</a>
+                <a href="#new" class="drawer-link">신제품</a>
+            </div>
+            <div class="drawer-group">
+                <p class="drawer-title">러쉬소식</p>
+                <a href="#brand" class="drawer-link">러쉬소개</a>
+                <a href="#stores" class="drawer-link">매장안내</a>
+            </div>
+        </nav>
+    </aside>
+    <section class="hero">
+        <div class="hero-left">
+            <p class="eyebrow">Fresh Handmade Cosmetics</p>
+            <h1 class="slogan">
+                Leaving the<br>
+                world <span class="accent">lusher</span><br>
+                than we found it.
+            </h1>
+            <p class="hero-subslogan">― 우리가 발견한 순간보다 더 아름답게.</p>
+            <p class="hero-desc">
+                내 피부에 무엇을 사용할지 진지하게 고민하는 분들을 위해.<br>
+                LUSH는 신선한 자연 원료를 손수 제작하여,<br>
+                동물실험 없이, 합성 보존제 없이 제공합니다.
+            </p>
+            <div class="hero-badges">
+                <span class="badge">Vegan Friendly</span>
+                <span class="badge">Cruelty Free</span>
+                <span class="badge">Fresh Ingredients</span>
+                <span class="badge">Handmade</span> 
+            </div>
+            <div class="hero-buttons">
+                <button class="view-more">View Best Sellers</button>
+                <button class="all-view">전체 카테고리 보기</button>
+            </div>
+        </div>
+        <div class="hero-right">
+            <div class="hero-slideshow">
+                <img class="hero-slide active" src="images/hero.png" alt="">
+                <img class="hero-slide" src="images/hero1.png" alt="">
+                <img class="hero-slide" src="images/hero2.png" alt="">
+                <img class="hero-slide" src="images/hero3.png" alt="">
+            </div>
+            <span class="scroll-top"></span>
+        </div> 
+    </section>
+
+    <section class="marquee">
+        <div class="marquee-track">
+            <div class="marquee-item">LUSH Fresh Handmade Cosmetics</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">BEST</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">BATH</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">SHOWER</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">BODY</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">HAIR</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">FACE</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">MAKEUP</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">FRAGRANCE</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">GIFT</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">LUSH Fresh Handmade Cosmetics</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">BEST</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">LUSH Fresh Handmade Cosmetics</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">BEST</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">BATH</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">SHOWER</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">BODY</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">HAIR</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">FACE</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">MAKEUP</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">FRAGRANCE</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">GIFT</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">LUSH Fresh Handmade Cosmetics</div>
+            <div class="marquee-dot"></div>
+            <div class="marquee-item">BEST</div>
+            <div class="marquee-dot"></div>
+        </div>
+    </section>
+
+    <section class="best-sellers reveal" id="best">
+        <div class="container">
+            <div class="section-header">
+                <p class="eyebrow">Our Favourites</p>
+                <h2 class="main-title">Best Sellers</h2>
+                <p class="sub-title">가장 많은 사랑을 받고 있는 베스트셀러</p>
+            </div>
+        
+        </div>
+        <div class="product-grid">
+            <article class="product-card">
+                <div class="item-img">
+                    <img src="images/best sellers1.png" alt="">
+                </div>
+                <div class="product-card-body">
+                    <p class="best-eyebrow">Accessory</p>
+                    <h3 class="product-name">러쉬 마사지 바 틴</h3>
+                    <p class="product-desc">Oval Tin — 마사지바 보관하기 좋은 틴케이스</p>
+                    <p class="product-price">8,000</p>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="item-img">
+                    <img src="images/best sellers2.png" alt="">
+                </div>
+                <div class="product-card-body">
+                    <p class="best-eyebrow">Hair</p>
+                    <h3 class="product-name">쉴드</h3>
+                    <p class="product-desc">Hair Serum — 프로텍팅 헤어 세럼</p>
+                    <p class="product-price">38,000</p>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="item-img">
+                    <img src="images/best sellers3.png" alt="">
+                </div>
+                <div class="product-card-body">
+                    <p class="best-eyebrow">Hair</p>
+                    <h3 class="product-name">수퍼 밀크</h3>
+                    <p class="product-desc">Hair Primer — 컨디셔닝 헤어 프라이머</p>
+                    <p class="product-price">38,000</p>
+                </div>
+            </article>
+            <article class="product-card">
+                <div class="item-img">
+                    <img src="images/best sellers4.png" alt="">
+                </div>
+                <div class="product-card-body">
+                    <p class="best-eyebrow">Skincare</p>
+                    <h3 class="product-name">마스크 오브 매그너민티</h3>
+                    <p class="product-desc">Power Mask — 민트의 쿨함과 꿀의 촉촉함이 가득</p>
+                    <p class="product-price">22,000</p>
+                </div>
+            </article>
+        </div>
+        <a href="#" class="section-link mobile-only">View All</a>
+    </section>
+
+    <section class="categories reveal" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <p class="eyebrow">Explore</p>
+                <h2 class="main-title">Shop by Category</h2>
+                <p class="sub-title">카테고리별로 만나보기</p>
+            </div> 
+            <div class="category-grid">
+                <div class="category-card">
+                    <img src="images/categorie1.png" alt="">
+                    <div class="card-overlay"></div>
+                    <div class="card-label">
+                        <p class="category-name">Bath</p>
+                        <p class="category-sub">Bath Bomb & Oil</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="images/categorie2.png" alt="">
+                    <div class="card-overlay"></div>
+                    <div class="card-label">
+                        <p class="category-name">Shower</p>
+                        <p class="category-sub">Gel & Scrub</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="images/categorie3.png" alt="">
+                    <div class="card-overlay"></div>
+                    <div class="card-label">
+                        <p class="category-name">Body</p>
+                        <p class="category-sub">Lotion & Massage bar</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="images/categorie4.png" alt="">
+                    <div class="card-overlay"></div>
+                    <div class="card-label">
+                        <p class="category-name">Hair</p>
+                        <p class="category-sub">Treatment & Shampoo</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="images/categorie5.png" alt="">
+                    <div class="card-overlay"></div>
+                    <div class="card-label">
+                        <p class="category-name">Face</p>
+                        <p class="category-sub">Toner & Mask</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="images/categorie6.png" alt="">
+                    <div class="card-overlay"></div>
+                    <div class="card-label">
+                        <p class="category-name">Makeup</p>
+                        <p class="category-sub">Lips & Color</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="images/categorie7.png" alt="">
+                    <div class="card-overlay"></div> 
+                    <div class="card-label">
+                        <p class="category-name">Fragrance</p>
+                        <p class="category-sub">Perfume & Candle</p>
+                    </div>
+                </div>
+                <div class="category-card"> 
+                    <img src="images/categorie8.png" alt="">
+                    <div class="card-overlay"></div>
+                    <div class="card-label">
+                        <p class="category-name">Gift</p>
+                        <p class="category-sub">Gift Sets & Wrapping</p>
+                    </div>
+                </div>
+            </div> 
+        </div>
+        <a href="#" class="section-link mobile-only">View All</a>
+    </section>
+
+    <section class="all-things reveal">
+        <p class="eyebrow">All Things LUSH</p>
+        <h2 class="main-title">
+            쇼핑부터 선물, AI추천까지<br>
+            러쉬의 서비스들을 한 번에 만나보세요.
+        </h2>
+
+        <div class="all-things-slider-wrapper">
+        <button class="all-things-prev">
+            <span class="nav-icon">&#10094;</span>
+        </button>
+        <div class="card-slide owl-carousel">
+            <div class="item">
+                <div class="all-things-card">
+                    <div class="all-things-img">
+                        <img src="images/all-things1.png" alt="">
+                    </div>
+                    <div class="all-things-content">
+                        <h3 class="all-things-name">러쉬디어</h3>
+                        <p class="all-things-desc">
+                            취향, 날씨 등을 반영해 당신에게 어울리는 향기 이야기를<br>
+                            푸시 알림으로 보내드려요. 오직 러쉬디어에만 만날 수 있는<br>
+                            선물까지!
+                        </p>     
+                        <a href="#" class="btn-dark">View More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="item">   
+                <div class="all-things-card">
+                    <div class="all-things-img">
+                        <img src="images/all-things2.png" alt="">
+                    </div>
+                    <div class="all-things-content">
+                        <h3 class="all-things-name">AI 러쉬 살롱</h3>
+                        <p class="all-things-desc">
+                            사진을 기반으로 나에게 딱 맞는 제품을 추천해줘요.<br>
+                            본인의 모발 상태, 원하는 향기, 사용 목적에 맞춰<br>
+                            디지털 컨설테이션을 받을 수 있어요.
+                        </p>     
+                        <a href="#" class="btn-dark">View More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <div class="all-things-card">
+                    <div class="all-things-img">
+                        <img src="images/all-things3.png" alt="">
+                    </div>
+                    <div class="all-things-content">
+                        <h3 class="all-things-name">러쉬 어스</h3>
+                        <p class="all-things-desc">
+                            러쉬를 사랑하는 사람들을 위한 멤버십 프로그램이에요.<br>
+                            파워 적립, 뱃지, 프리미엄 서비스 등<br>
+                            다양한 멤버십 전용 혜택을 제공해드려요.
+                        </p>     
+                        <a href="#" class="btn-dark">View More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <div class="all-things-card">
+                    <div class="all-things-img">
+                        <img src="images/all-things4.png" alt="">
+                    </div>
+                    <div class="all-things-content">
+                        <h3 class="all-things-name">시크릿 박스</h3>
+                        <p class="all-things-desc">
+                            비밀스럽게 엄선한 제품들에 특별한 컨셉과<br>
+                            스토리를 담아 완성한 러쉬만의 특별한 랜덤박스예요!
+                        </p>     
+                        <a href="#" class="btn-dark">View More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <div class="all-things-card">
+                    <div class="all-things-img">
+                        <img src="images/all-things5.png" alt="">
+                    </div>
+                    <div class="all-things-content">
+                        <h3 class="all-things-name">선물하기</h3>
+                        <p class="all-things-desc">
+                            주소를 몰라도 바로 카카오톡으로 바로 선물할 수 있어요.<br>
+                            선물하기 전용 박스에 메시지 카드와 함께 러쉬의 향기를<br>
+                            정성 담아 보내드려요.
+                        </p>     
+                        <a href="#" class="btn-dark">View More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="all-things-next">
+            <span class="nav-icon">&#10095;</span>
+        </button>
+        </div>
+    </section>
+
+    <section class="section-brand reveal" id="brand">
+        <div class="brand-inner">
+            <div class="brand-left">
+                <p class="eyebrow">Our Philosophy</p>
+                <h2 class="main-title">
+                    Fresh.<br>
+                    Handmade.<br>
+                    Ethical.
+                </h2>
+                <p class="brand-desc">
+                    LUSH는 1995년 영국에서 시작되었습니다.<br>
+                    신선한 원료, 핸드메이드, 그리고 윤리적인 가치.<br>
+                    30년이 지난 지금까지도 LUSH가 지켜오고 있는 철학입니다.
+                </p>
+                <p class="brand-desc">
+                    합성 보존제를 사용하지 않으며, 동물실험을 하지 않습니다.<br>
+                    모든 제품은 정성을 담아 손수 만들어집니다.
+                </p>
+
+                <ul class="brand-list">
+                    <li class="brand-list-item">
+                        <span class="brand-list-num">01</span>
+                        <div class="brand-list-content">
+                            <p class="brand-list-title">100% Vegetarian</p>
+                            <p class="brand-list-desc">모든 제품은 베지테리언(Vegetarian) 원료를 바탕으로, 신선한 원료와 안전한 성분을 사용합니다.</p>
+                        </div>
+                    </li>
+                    <li class="brand-list-item">
+                        <span class="brand-list-num">02</span>
+                        <div class="brand-list-content">
+                            <p class="brand-list-title">Cruelty Free</p>
+                            <p class="brand-list-desc">동물실험을 하지 않으며, 윤리적인 기준 아래 원재료를 공정하게 공급받습니다.</p>
+                        </div>
+                    </li>
+                    <li class="brand-list-item">
+                        <span class="brand-list-num">03</span>
+                        <div class="brand-list-content">
+                            <p class="brand-list-title">Fresh Handmade</p>
+                            <p class="brand-list-desc">합성 보존제를 최소화하고, 신선한 상태로 손수 만들어집니다.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="brand-right">
+                <div class="brand-img-main">
+                    <img src="images/brand1.png" alt="">
+                </div>
+                <div class="brand-img-secondary">
+                    <img src="images/brand2.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-store reveal" id="stores">
+        <div class="store-inner">
+            <div class="store-left">
+                <img src="images/shop.png" alt="">
+            </div>
+            <div class="store-right">
+                <p class="eyebrow">Store Locator</p>
+                <h2 class="main-title">
+                    Find Your<br>
+                    Nearest LUSH
+                </h2>
+                <p class="store-handwriting">
+                    가까운 매장을 찾아<br>
+                    향기로운 러쉬를 만나보세요.
+                </p>
+                <p class="store-desc">손을 씻고 싶을 때 언제든 러쉬 매장을 들려주세요.</p>
+                <a href="#" class="btn-dark">View More</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-gift reveal" id="gift">
+        <div class="gift-left">
+            <img src="images/gift.png" alt="">
+        </div>
+        <div class="gift-right">
+            <p class="eyebrow">For Someone Special</p>
+            <h2 class="main-title">
+                The Perfect<br>
+                Gift, Always.
+            </h2>
+            <p class="gift-desc">
+                마음을 전하고 싶을 때 러쉬의 스윗 기프트.<br>
+                기프트와 함께, 고마움을 표현하고<br>
+                따뜻하게 응원하는 마음을 전한다면<br>
+                모두에게 즐거운 선물이 되어줄 거예요.
+            </p>
+            <a href="#" class="btn-dark">Buy now</a>
+        </div>
+    </section>
+
+    <section class="new-arrivals reveal" id="new">
+        <div class="container">
+            <div class="top-row">
+                <div class="section-header">
+                    <p class="eyebrow">New & Notable</p>
+                    <h2 class="main-title">Fresh Arrivals</h2>
+                    <p class="sub-title">신상품 · 추천 아이템</p>
+                </div>
+                
+            </div>
+
+            <div class="slider-wrapper">
+                <button class="slider-nav slider-prev">
+                    <span class="nav-icon">&#10094;</span>
+                </button>
+
+                <div class="newproduct-grid owl-carousel">
+                    <article class="newproduct-card">
+                        <div class="product-card-img">
+                            <img src="images/new-item1.png" alt="">
+                        </div>
+                        <div class="product-card-body">
+                            <p class="product-cat">Shampoo</p>
+                            <h3 class="product-name">수퍼 밀크</h3>
+                            <p class="product-price">26,000</p>
+                        </div>
+                    </article>
+                    <article class="newproduct-card">
+                        <div class="product-card-img">
+                            <img src="images/new-item2.png" alt="">
+                        </div>
+                        <div class="product-card-body">
+                            <p class="product-cat">Hair Primer</p>
+                            <h3 class="product-name">스티키 데이츠</h3>
+                            <p class="product-price">38,000</p>
+                        </div>
+                    </article>
+                    <article class="newproduct-card">
+                        <div class="product-card-img">
+                            <img src="images/new-item3.png" alt="">
+                        </div>
+                        <div class="product-card-body">
+                            <p class="product-cat">Hand Cream</p>
+                            <h3 class="product-name">플랙씨드</h3>
+                            <p class="product-price">20,000</p>
+                        </div>
+                    </article>
+                    <article class="newproduct-card">
+                        <div class="product-card-img">
+                            <img src="images/new-item4.png" alt="">
+                        </div>
+                        <div class="product-card-body">
+                            <p class="product-cat">Hair Conditioner</p>
+                            <h3 class="product-name">수퍼 밀크</h3>
+                            <p class="product-price">26,000</p>
+                        </div>
+                    </article>
+                    <article class="newproduct-card">
+                        <div class="product-card-img">
+                            <img src="images/new-item5.png" alt="">
+                        </div>
+                        <div class="product-card-body">
+                            <p class="product-cat">Dusting Powder</p>
+                            <h3 class="product-name">수퍼 밀크</h3>
+                            <p class="product-price">25,000</p>
+                        </div>
+                    </article>
+                    <article class="newproduct-card">
+                        <div class="product-card-img">
+                            <img src="images/new-item6.png" alt="">
+                        </div>
+                        <div class="product-card-body">
+                            <p class="product-cat">Massage Bar</p>
+                            <h3 class="product-name">브라질리언 붐</h3>
+                            <p class="product-price">25,000</p>
+                        </div>
+                    </article>
+                    <article class="newproduct-card">
+                        <div class="product-card-img">
+                            <img src="images/new-item7.png" alt="">
+                        </div>
+                        <div class="product-card-body">
+                            <p class="product-cat">Fresh Dewy Treatment</p>
+                            <h3 class="product-name">아하</h3>
+                            <p class="product-price">30,000</p>
+                        </div>
+                    </article>
+                </div>
+                <button class="slider-nav slider-next">
+                    <span class="nav-icon">&#10095;</span>
+                </button>
+            </div>    
+        </div>
+        <a href="#" class="section-link mobile-only">View All</a>
+    </section>
+
+    <section class="section-qr reveal">
+        <div class="qr-inner">
+            <div class="qr-left">
+                <p class="mobile-label">Mobile Shopping</p>
+                <h2 class="qr-title">Take LUSH<br>Anywhere</h2>
+                <p class="qr-desc">QR 코드를 찍고 모바일에서 편리하게 쇼핑해 보세요!</p>
+                <div class="qr-app-buttons">
+                    <a href="#" class="qr-app-btn">
+                        <img src="images/Apple Inc.png" alt="">
+                        <div>
+                            <span class="app-text-top">Download on the</span>
+                            <span class="app-text-bottom">App Store</span>
+                        </div>
+                    </a>
+                    <a href="#" class="qr-app-btn">
+                        <img src="images/Google Play.png" alt="">
+                        <div>
+                            <span class="app-text-top">Get it on</span>
+                            <span class="app-text-bottom">Google Play</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="qr-divider"></div>
+        
+            <div class="qr-right">
+                <img src="images/Vector.png" alt="">
+                <p class="qr-store-name">LUSH Mobile Store</p>
+                <a href="https://www.lush.co.kr/m" class="qr-store-url" target="_blank" rel="noopener">lush.co.kr/m</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <nav class="footer-nav">
+                <a href="#">개인정보처리방침</a>
+                <a href="#">영상정보관리지침</a>
+                <a href="#">이용약관</a>
+                <a href="#">공지사항</a>
+                <p class="footer-logo">LUSH</p>
+            </nav>
+
+            <div>
+                <div class="footer-company">
+                    <p>서울 강남구 학동로 336 (메이트리 빌딩(matree B/D)) 1층 주식회사 러쉬코리아</p>
+                    <p>사이트 운영자 : 주식회사 러쉬코리아 | 대표이사 : 우미령</p>
+                    <p>사업자 등록번호 : 201-81-77964 사업자정보확인</p>
+                    <p>통신판매업 신고번호 : 2012-서울서초-0647 | 개인정보보호책임자 : 장승웅</p>
+                </div>
+                <div class="footer-copyright">
+                    <p>COPYRIGHT © LUSHKOREA.CO.LTD.ALL RIGHTS RESERVED.</p>
+                    <p>TRADEMARKS ARE OWNED BY COSMETIC WARRIORS AND USED UNDER LICENCE.</p>
+                </div>
+            </div>
+
+            <div></div>
+
+            <div class="footer-contact">
+                <div class="footer-contact-block">
+                    <p>고객센터</p>
+                    <p>1644-2357</p>
+                    <p>webmaster@lush.co.kr</p>
+                </div>
+                <div class="footer-contact-block">
+                    <p>기업선물</p>
+                    <p>070-4713-8543</p>
+                    <p>order@lush.co.kr</p>
+                </div>
+                <div class="footer-contact-block">
+                    <p>상담전화 13:00~16:00 (평일)</p>
+                    <p>상담톡 10:00~16:00 (평일)</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="main.js"></script>
+
+</body> 
+</html>
